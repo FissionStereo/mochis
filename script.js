@@ -19,14 +19,14 @@ let collectedHearts = 0;
 let currentMemory = 0;
 
 const loveNotes = [
-  "Amo tu sonrisa porque me cambia el día.",
-  "Amo tu ternura, incluso en los momentos más simples.",
-  "Amo que contigo todo se siente más bonito.",
-  "Amo tus ojitos y esa paz que me das.",
-  "Amo cuidarte y hacerte sentir amada.",
-  "Amo nuestras fotos porque guardan mi felicidad.",
-  "Amo que seas tu, exactamente tu.",
-  "Amo imaginar un futuro donde sigamos juntos."
+  "Este corazoncito dice que eres mi persona favorita.",
+  "Me encanta cuando te tengo cerquita, todo se siente más bonito.",
+  "Tus ojitos tienen esa magia que me arregla cualquier día.",
+  "Quiero cuidarte bonito y hacerte sentir amada siempre.",
+  "Eres mi calma, mi sonrisa y mi lugar seguro.",
+  "Gracias por existir así de linda en mi vida.",
+  "Mi corazón te escoge a ti sin pensarlo dos veces.",
+  "Te amo muchísimo, mi mochi preciosa."
 ];
 
 const memories = [
@@ -123,7 +123,7 @@ function collectHeart(event) {
     heartTarget.classList.add("hidden");
     openMemories.classList.remove("hidden");
     gameNote.textContent =
-      "Listo, amor. Desbloqueaste los recuerdos más bonitos.";
+      "Listo, mi amor. Te dejé más cositas lindas para ti.";
     return;
   }
 
@@ -247,7 +247,7 @@ document.addEventListener("click", (event) => {
       currentMemory = 0;
       heartCount.textContent = "0";
       progressFill.style.width = "0%";
-      gameNote.textContent = "Cada corazón tiene una razón por la que te amo.";
+      gameNote.textContent = "Un mensajito bonito pa ti, mi amor.";
       heartTarget.classList.remove("hidden");
       openMemories.classList.add("hidden");
       openFinal.classList.add("hidden");
