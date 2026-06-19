@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Un jueguito para mi amor</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="love-bg" id="loveBg" aria-hidden="true"></div>
+    <main class="app-shell">
+      <section class="screen intro-screen is-active" data-screen="intro">
+        <div class="intro-photo">
+          <img src="assets/foto-4.png" alt="Foto de nosotros sonriendo" />
+        </div>
+
+        <div class="intro-copy">
+          <p class="eyebrow">Nivel 1: presiona empezar</p>
+          <h1>Para la persona que amo con todo mi corazón</h1>
+          <p>
+            Hice este jueguito para recordarte, de una forma bonita, que eres
+            mi lugar favorito y que te amo muchísimo.
+          </p>
+          <button class="primary-button" type="button" data-action="start">
+            Empezar
+          </button>
+        </div>
+      </section>
+
+      <section class="screen game-screen" data-screen="game">
+        <header class="screen-header">
+          <p class="eyebrow">Nivel 2: junta corazones</p>
+          <h2>Atrapa 8 corazones para desbloquear recuerdos</h2>
+          <div class="progress-wrap" aria-label="Progreso del juego">
+            <div class="progress-bar">
+              <span id="progressFill"></span>
+            </div>
+            <strong><span id="heartCount">0</span>/8</strong>
+          </div>
+        </header>
+
+        <div class="heart-board" id="heartBoard" aria-live="polite">
+          <button class="heart-target" id="heartTarget" type="button">
+            &hearts;
+          </button>
+        </div>
+
+        <p class="game-note" id="gameNote">
+          Cada corazón tiene una razón por la que te amo.
+        </p>
+
+        <button
+          class="secondary-button hidden"
+          id="openMemories"
+          type="button"
+          data-action="memories"
+        >
+          Ver recuerdos
+        </button>
+      </section>
+
+      <section class="screen memories-screen" data-screen="memories">
+        <header class="screen-header">
+          <p class="eyebrow">Nivel 3: abre los recuerdos</p>
+          <h2>Cinco fotos, cinco razones para amarte más</h2>
+        </header>
+
+        <div class="memory-stage">
+          <button class="arrow-button" type="button" data-action="prev-memory">
+            &lsaquo;
+          </button>
+
+          <article class="memory-card">
+            <img id="memoryImage" src="assets/foto-1.png" alt="Recuerdo juntos" />
+            <div class="memory-copy">
+              <p id="memoryStep">Recuerdo 1 de 5</p>
+              <h3 id="memoryTitle">Tu ternura</h3>
+              <p id="memoryText">
+                Me encanta esa forma tuya de hacer que todo se sienta mas
+                suave, mas bonito y mas nuestro.
+              </p>
+            </div>
+          </article>
+
+          <button class="arrow-button" type="button" data-action="next-memory">
+            &rsaquo;
+          </button>
+        </div>
+
+        <div class="dots" id="memoryDots" aria-label="Recuerdos disponibles"></div>
+
+        <button class="primary-button" type="button" data-action="quiz">
+          Ultimo nivel
+        </button>
+      </section>
+
+      <section class="screen quiz-screen" data-screen="quiz">
+        <header class="screen-header">
+          <p class="eyebrow">Nivel 4: pregunta facil</p>
+          <h2>¿Cuánto te amo?</h2>
+        </header>
+
+        <div class="quiz-options">
+          <button type="button" data-answer="small">Mucho</button>
+          <button type="button" data-answer="big">Muchísimo</button>
+          <button type="button" data-answer="forever">
+            Mas de lo que cabe aqui
+          </button>
+        </div>
+
+        <p class="quiz-result" id="quizResult">
+          Elige una respuesta. Pista: todas se quedan cortas.
+        </p>
+
+        <button
+          class="primary-button hidden"
+          id="openFinal"
+          type="button"
+          data-action="final"
+        >
+          Abrir carta final
+        </button>
+      </section>
+
+      <section class="screen final-screen" data-screen="final">
+        <div class="final-layout">
+          <div class="photo-strip" aria-label="Galeria de fotos">
+            <img src="assets/foto-1.png" alt="Foto bonita de mi novia" />
+            <img src="assets/foto-2.png" alt="Foto de nosotros juntos" />
+            <img src="assets/foto-3.png" alt="Foto de mi novia con torta" />
+            <img src="assets/foto-5.png" alt="Foto de una salida juntos" />
+          </div>
+
+          <article class="letter">
+            <p class="eyebrow">Carta desbloqueada</p>
+            <h2>Mi amor, te amo mucho</h2>
+            <p>
+              Gracias por ser mi alegria, mi calma y mi parte favorita de los
+              días. Amo tu sonrisa, tus ojitos, tu forma de estar conmigo y la
+              manera en que haces que cualquier momento se vuelva especial.
+            </p>
+            <p>
+              Si algún día se te olvida cuánto te amo, abre esta página otra
+              vez: aquí queda guardado que mi corazón te escoge a ti, una y mil
+              veces.
+            </p>
+
+            <blockquote>
+              <p>Por una mirada, un mundo;</p>
+              <p>Por una sonrisa, un cielo;</p>
+              <p>Por un beso... ¡yo no sé</p>
+              <p>Qué te diera por un beso!</p>
+              <cite>un poemita de gustavo écquer mochi</cite>
+            </blockquote>
+
+            <button class="secondary-button" type="button" data-action="restart">
+              Jugar otra vez
+            </button>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
