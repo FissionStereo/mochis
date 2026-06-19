@@ -32,33 +32,29 @@ const loveNotes = [
 const memories = [
   {
     image: "assets/foto-1.png",
-    title: "Tu ternura",
-    text:
-      "Me encanta esa forma tuya de hacer que todo se sienta más suave, más bonito y más nuestro."
+    title: "Razón 1",
+    text: "Amo cuando silbas al dormir."
   },
   {
     image: "assets/foto-2.png",
-    title: "Nuestra alegria",
-    text:
-      "A tu lado hasta una foto movida guarda algo perfecto: nosotros felices, juntos, siendo equipo."
+    title: "Razón 2",
+    text: "Amo cuando reniegas porque piensas que no te amo."
   },
   {
     image: "assets/foto-3.png",
-    title: "Tu sonrisa",
-    text:
-      "Tu sonrisa tiene algo que me calma y me emociona al mismo tiempo. Es de mis cosas favoritas del mundo."
+    title: "Razón 3",
+    text: "Amo besarte las manos y tenerte conmigo."
   },
   {
     image: "assets/foto-4.png",
-    title: "Mi lugar favorito",
+    title: "Razón 4",
     text:
-      "Cuando estoy cerca de ti, todo se acomoda. No necesito demasiado si te tengo a mi lado."
+      "Amo que cada recuerdo contigo me confirma lo mismo: te amo muchísimo y quiero seguir construyendo momentos contigo."
   },
   {
     image: "assets/foto-5.png",
-    title: "Lo nuestro",
-    text:
-      "Cada recuerdo contigo me confirma lo mismo: te amo muchísimo y quiero seguir construyendo momentos contigo."
+    title: "Razón 5",
+    text: "Te amo porque para eso nací, para amarte por siempre."
   }
 ];
 
@@ -185,7 +181,7 @@ function handleQuiz(button) {
 }
 
 function makeConfetti() {
-  const pieces = 76;
+  const pieces = 34;
 
   for (let index = 0; index < pieces; index += 1) {
     const piece = document.createElement("span");
@@ -206,7 +202,7 @@ function buildFloatingHearts() {
   }
 
   const colors = ["#e84470", "#b92d73", "#ff795d", "#21a7a1", "#f5b84b"];
-  const hearts = 42;
+  const hearts = window.matchMedia("(max-width: 700px)").matches ? 10 : 16;
 
   loveBg.innerHTML = "";
 

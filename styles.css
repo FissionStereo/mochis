@@ -595,6 +595,89 @@ cite a {
   animation: fall 2400ms linear forwards;
 }
 
+/* Performance tune: keep the page romantic without overloading the browser. */
+body {
+  background-size: 100% 100%;
+  animation: none;
+}
+
+body::before {
+  opacity: 0.5;
+  animation: none;
+}
+
+body::after {
+  opacity: 0.55;
+  animation-duration: 34s;
+}
+
+.love-bg span {
+  filter: none;
+  will-change: transform, opacity;
+}
+
+.intro-copy,
+.screen-header,
+.letter,
+.memory-card,
+.quiz-options {
+  background: rgba(255, 250, 252, 0.9);
+  backdrop-filter: none;
+  animation: none;
+}
+
+.intro-photo,
+.intro-photo img,
+.memory-card,
+.memory-card img,
+.photo-strip img,
+.letter,
+blockquote {
+  animation: none;
+}
+
+h1 {
+  animation-duration: 4.8s;
+}
+
+.primary-button,
+.secondary-button {
+  animation: none;
+}
+
+.primary-button::after,
+.secondary-button::after,
+.quiz-options button::after {
+  animation-duration: 4.8s;
+}
+
+.progress-bar span {
+  animation-duration: 3.4s;
+}
+
+.heart-board,
+.heart-board::after {
+  animation: none;
+}
+
+.heart-target {
+  box-shadow: 0 12px 24px rgba(232, 68, 112, 0.24);
+  animation: heartbeat 1.35s ease-in-out infinite;
+  will-change: transform;
+}
+
+.arrow-button {
+  animation: none;
+}
+
+.dots button.is-active {
+  animation-duration: 1.8s;
+}
+
+blockquote::after {
+  animation-duration: 2.4s;
+}
+
 @keyframes rise {
   from {
     opacity: 0;
